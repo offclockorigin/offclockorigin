@@ -41,3 +41,7 @@ The original prints `MATCH`. Run it with [one-byte-changed.txt](https://github.c
 ## Technology docs and tests
 
 The [OFFCLOCK technology guide](https://github.com/offclockorigin/origin-studio-examples/blob/main/TECHNOLOGY.md) covers Origin Studio, all seven community tools, and Origin Forge. The pinned demo includes [three repeatable checksum checks](https://github.com/offclockorigin/origin-studio-examples/blob/main/test_examples.py) that run with Python 3 and use only synthetic sample files.
+
+## CLOCK OUT arcade
+
+See the [official CLOCK OUT showcase](https://github.com/offclockorigin/clock-out) for modes, controls, and rankings, or [play the full game](https://offclockorigin.com/play) free on the OFFCLOCK website.
