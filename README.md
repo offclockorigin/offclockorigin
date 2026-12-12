@@ -27,3 +27,13 @@ No account, wallet, or token is required to use the tools or play the game.
 [Whitepaper](https://offclockorigin.com/whitepaper) · [Tokenomics](https://offclockorigin.com/tokenomics) · [OFFC/SOL on DEX Screener](https://dexscreener.com/solana/FRuyG5ukixzwhagn5nX1ywR2G2DjMXGcwJXMX6iXQtYE)
 
 For project support: [support@offclockorigin.com](mailto:support@offclockorigin.com).
+
+## Run a checksum locally
+
+Download [verify_checksum.py](https://github.com/offclockorigin/offclockorigin/blob/main/verify_checksum.py) and [original.txt](https://github.com/offclockorigin/origin-studio-examples/blob/main/original.txt) into the same folder. With Python 3, run:
+
+```sh
+python verify_checksum.py original.txt f68a5a6a39d96d9aa654c8edf97590e16a01691b1e73e08297b534f1e185fe15
+```
+
+The original prints `MATCH`. Run it with [one-byte-changed.txt](https://github.com/offclockorigin/origin-studio-examples/blob/main/one-byte-changed.txt) and the same hash to see `MISMATCH`. A matching checksum confirms matching bytes, not that a file is safe.
