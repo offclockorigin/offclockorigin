@@ -37,3 +37,7 @@ python verify_checksum.py original.txt f68a5a6a39d96d9aa654c8edf97590e16a01691b1
 ```
 
 The original prints `MATCH`. Run it with [one-byte-changed.txt](https://github.com/offclockorigin/origin-studio-examples/blob/main/one-byte-changed.txt) and the same hash to see `MISMATCH`. A matching checksum confirms matching bytes, not that a file is safe.
+
+## Technology docs and tests
+
+The [OFFCLOCK technology guide](https://github.com/offclockorigin/origin-studio-examples/blob/main/TECHNOLOGY.md) covers Origin Studio, all seven community tools, and Origin Forge. The pinned demo includes [three repeatable checksum checks](https://github.com/offclockorigin/origin-studio-examples/blob/main/test_examples.py) that run with Python 3 and use only synthetic sample files.
